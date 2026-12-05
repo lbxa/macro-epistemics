@@ -4,6 +4,8 @@
 
 Every record, newest first. See [README](./README.md) for when and how to write one.
 
+- [Show the authors in the ICML working draft](./show-authors-in-the-icml-working-draft.md) — 2026-12-05
+- [Use the ICML 2025 template for the working manuscript](./use-icml-template-for-working-manuscript.md) — 2026-12-05
 - [Appendix prose flows in two columns](./appendix-prose-flows-in-two-columns.md) — 2026-11-20
 - [Separate fast Stop hooks from runtime verification](./separate-fast-hooks-from-runtime-verification.md) — 2026-11-20
 - [The two-column paper keeps a full-width supplement](./two-column-paper-keeps-a-full-width-supplement.md) — 2026-11-20

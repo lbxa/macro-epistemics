@@ -1,38 +1,30 @@
 % !TEX TS-program = pdflatexmk
 % !TEX encoding = UTF-8 Unicode
-\documentclass[11pt,letterpaper]{article}
+\documentclass{article}
 \input{preamble}
 
-\title{Confidence, Correction, and Consensus: Evaluating Language Models Under Dispute}
-\author{Lucas Barbosa (NYU) \and Stefan Gazzana (Roundarc)}
-\date{}
+\icmltitlerunning{Confidence, Correction, and Consensus}
 
 \begin{document}
-\sloppy
-\twocolumn[{%
-\begin{center}
-  \hrule height 3pt
-  \vspace{13pt}
-  {\fontsize{20}{24}\selectfont\bfseries
-    Confidence, Correction, and Consensus:\\Evaluating Language Models Under Dispute\par}
-  \vspace{13pt}
-  \hrule height 1pt
-  \vspace{13pt}
-  \begin{tabular}{cc}
-    Lucas Barbosa\footnotemark & Stefan Gazzana\\
-    {\small NYU} & {\small Roundarc}
-  \end{tabular}\par
-  \vspace{13pt}
+\twocolumn[
+  \icmltitle{Confidence, Correction, and Consensus:\texorpdfstring{\\}{ }%
+    Evaluating Language Models Under Dispute}
 
-  {\fontsize{14}{18}\selectfont\bfseries Abstract\par}
-  \vspace{7pt}
-  \begin{minipage}{0.86\textwidth}
-    \input{sections/abstract}
-  \end{minipage}
-\end{center}
-}]
-\footnotetext{Correspondence:
-  \href{mailto:lucas.barbosa@nyu.edu}{lucas.barbosa@nyu.edu}}
+  \begin{icmlauthorlist}
+    \icmlauthor{Lucas Barbosa}{nyu}
+    \icmlauthor{Stefan Gazzana}{roundarc}
+  \end{icmlauthorlist}
+  \icmlaffiliation{nyu}{NYU}
+  \icmlaffiliation{roundarc}{Roundarc}
+  \icmlcorrespondingauthor{Lucas Barbosa}{lucas.barbosa@nyu.edu}
+  \icmlkeywords{Language Model Evaluation, Confidence Calibration, Dispute Resolution}
+  \vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+  \input{sections/abstract}
+\end{abstract}
 
 \input{sections/outline}
 \end{document}

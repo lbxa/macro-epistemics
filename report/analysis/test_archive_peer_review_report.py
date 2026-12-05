@@ -61,7 +61,11 @@ class PeerReviewArchiveTests(unittest.TestCase):
             **{value["artifact"]: value["digest"] for value in artifacts.values()},
         }
         for name, content in {
+            "report/.AGENTS.md": "Template conventions",
             "report/epistemics/main.tex": "A reviewed paper",
+            "report/epistemics/icml2025.sty": "ICML format fixture",
+            "report/epistemics/icml2025.bst": "ICML bibliography style fixture",
+            "report/epistemics/references.bib": "Citations fixture",
             "report/epistemics/build/main.pdf": "PDF fixture",
             "report/epistemics/build/main.log": "Build output excluded",
             "report/epistemics/sections/results.tex": "Results",
@@ -99,6 +103,10 @@ class PeerReviewArchiveTests(unittest.TestCase):
         names = selected_files(self.root)
         self.assertIn("report/data/peer-review-results.json", names)
         self.assertIn("tasks/catalog.json", names)
+        self.assertIn("report/.AGENTS.md", names)
+        self.assertIn("report/epistemics/icml2025.sty", names)
+        self.assertIn("report/epistemics/icml2025.bst", names)
+        self.assertIn("report/epistemics/references.bib", names)
         self.assertNotIn("report/data/private-calls.jsonl", names)
         self.assertFalse(any("operator-only" in name for name in names))
         self.assertFalse(any("stage-2" in name for name in names))

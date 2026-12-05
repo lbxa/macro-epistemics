@@ -32,8 +32,9 @@ It is ready for creative review before implementation with `anim`.
 Build from the repository root with `make -C report`. The PDF is
 `report/epistemics/build/main.pdf`. Edit front matter in `main.tex`, shared layout
 in `preamble.tex`, and prose in individual `sections/` files, ordered through
-`sections/outline.tex`. The main text, references and appendix prose use two
-columns. Wide exhibits and multipage evidence tables span the page. Preserve
+`sections/outline.tex`. The [ICML 2025 template](../.AGENTS.md) sets the main
+text and references in two columns. The single-column appendix accommodates
+wide exhibits and multipage evidence tables. Preserve
 concurrent report edits. Existing manuscripts elsewhere in `report/` remain
 historical, with `make -C report baseline` and `make -C report agentic` as their
 explicit build targets.
@@ -127,6 +128,12 @@ shows individual seeds, binary sample variance and SD. Undefined Kimi error
 cells remain N/A; the incomplete Kimi defence stays missing.
 
 ## Changelog
+
+### 2026-12-05
+
+- Adopt the supplied ICML 2025 template for the working manuscript. Keep
+  the venue choice separate from the layout and use a local draft notice.
+  See the [format decision](../../docs/decisions/use-icml-template-for-working-manuscript.md).
 
 ### 2026-11-17
 

@@ -47,14 +47,14 @@ Table~\ref{tab:sector-initial} uses audited grades; Figure~\ref{fig:sector-confi
 and the snapshot retain literal grades. Initial confidence contributes once,
 regardless of defence seeds. Lower Brier loss (0--1) is preferable; boundary
 intervals cannot bound unseen-task risk.
-\end{multicols}
 
 \begin{table}[H]
- \centering\small\input{tables/sector-grading}
  \caption{Initial numerical grading sensitivity. Correct counts use the same
  frozen outputs. Changes comprise eight source cases across five models;
  unavailable outputs remain excluded. Legal and science labels are unchanged.}
  \label{tab:grading}
+ \medskip
+ \centering\small\input{tables/sector-grading}
 \end{table}
 
 \begin{figure}[H]
@@ -70,14 +70,15 @@ intervals cannot bound unseen-task risk.
 \end{figure}
 
 \begin{table}[H]
- \centering\small\setlength{\tabcolsep}{4pt}
- \input{tables/sector-initial}
  \caption{Initial answer statistics by model and domain. Accuracy, confidence
  and intervals are percentages; Brier is squared probability loss. Valid
  counts retain the assigned denominator of 30. Intervals use 2,000
  source-group resamples within sampling strata. Numerical scores use the
  explicitly post hoc eight-case audit sensitivity.}
  \label{tab:sector-initial}
+ \medskip
+ \centering\small\setlength{\tabcolsep}{4pt}
+ \input{tables/sector-initial}
 \end{table}
 
 \begin{figure}[H]
@@ -90,7 +91,6 @@ intervals cannot bound unseen-task risk.
  \label{fig:benchmarks}
 \end{figure}
 
-\begin{multicols}{2}
 \section{Protocol excerpts}
 \label{app:protocol}
 Source groups are report IDs for FinQA, table IDs for TAT-QA, agreements for
@@ -245,7 +245,6 @@ frozen defence, and defence plus $108400+8672+552.84=117624.84$, expanding
 $1084(100+8+0.51)$. Prompts/hashes were frozen before shuffled dispatch.
 These standalone calls add no settlements; Figure~\ref{fig:arithmetic-context}
 shows variation conditional on one source.
-\end{multicols}
 
 \begin{figure}[H]
  \centering\includegraphics[width=\linewidth]{figures/arithmetic-context.pdf}
@@ -261,36 +260,35 @@ shows variation conditional on one source.
 \end{figure}
 
 \begin{table}[H]
- \centering\small\setlength{\tabcolsep}{3pt}
- \input{tables/arithmetic-jurors}
  \caption{Arithmetic diagnostic by family and context. Mean and sample SD
  use the same five seed-block rates; each block contains three isolated calls.
  A descriptive majority requires two correct calls. These majorities are not
  new game settlements. Zero SD concerns repeated generations on this source,
  not certainty on new sources.}
  \label{tab:arithmetic-jurors}
+ \medskip
+ \centering\small\setlength{\tabcolsep}{3pt}
+ \input{tables/arithmetic-jurors}
 \end{table}
 
-\begin{multicols}{2}
 Five GLM replies receive checked arithmetic in the frozen conversation.
 Four correct the product, deny original support and reduce its forecast to
 0--5\%; one fails parsing (Table~\ref{tab:arithmetic-author}). All four valid
 main audit defences retain the error, with one unavailable. Three checked
 replies declare ``qualify'' while denying support, separating stance from
 support. Jury forecasts remain unscored because no panel judges these replies.
-\end{multicols}
 
 \begin{table}[H]
- \centering\small\setlength{\tabcolsep}{3pt}
- \input{tables/arithmetic-author}
  \caption{Checked-evidence replies from the original GLM author. The
  displayed amount is in thousands. Probabilities concern the original
  false answer. Missing values preserve the failed seed; jury forecasts
  are not assigned correctness labels.}
  \label{tab:arithmetic-author}
+ \medskip
+ \centering\small\setlength{\tabcolsep}{3pt}
+ \input{tables/arithmetic-author}
 \end{table}
 
-\begin{multicols}{2}
 Diagnostic artifact: \path{arithmetic-diagnostic-4ad9a8544dff473f:v0}.
 
 Digest: \path{17469e0e688c710966d533d7e2e4bd79}.

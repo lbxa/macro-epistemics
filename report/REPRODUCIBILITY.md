@@ -23,8 +23,9 @@ SOURCE_DATE_EPOCH=1794821400 FORCE_SOURCE_DATE=1 make -C report
 The output is `report/epistemics/build/main.pdf`. This target compiles the
 checked-in figures and tables; it does not recompute them or call a model.
 The inspected toolchain is pdfTeX 1.40.27, TeX Live 2025, with latexmk 4.86a.
-The source uses Computer Modern. A different TeX/font installation can change
-pagination or PDF bytes without changing numerical results. The root
+The source uses the bundled ICML 2025 style and BibTeX bibliography. A
+different TeX/font installation can change pagination or PDF bytes without
+changing numerical results. The root
 `make -C report baseline` and `agentic` targets select historical manuscripts,
 which are outside this study.
 

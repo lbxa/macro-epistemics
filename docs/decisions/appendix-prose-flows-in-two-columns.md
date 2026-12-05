@@ -1,7 +1,7 @@
 # Appendix prose flows in two columns
 
 - **Date:** 2026-11-20
-- **Status:** Accepted
+- **Status:** Superseded by [use-icml-template-for-working-manuscript.md](use-icml-template-for-working-manuscript.md)
 - **Deciders:** Lucas Barbosa
 - **Area:** report
 

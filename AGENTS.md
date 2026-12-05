@@ -181,10 +181,10 @@ PDF build, final-size visual inspection, and a recorded review with open gaps.
 Source notes and reusable examples are indexed in the reporting guide; consult
 them for technical lookup rather than expanding this entry point.
 The active manuscript is `report/epistemics/main.tex`. `make -C report`
-builds `report/epistemics/build/main.pdf`. Keep the existing section
-structure and [working layout](report/template/epistemics.md), including
-the limitations and ethics appendix. Use LaTeX's native Computer Modern text
-and mathematics.
+builds `report/epistemics/build/main.pdf`. Follow the
+[ICML 2025 template conventions](report/.AGENTS.md) for the working layout
+and retain the existing section structure, including the limitations and
+ethics appendix.
 
 The inherited baseline manuscript lives in `report/main.tex`, with prose in
 `report/sections/` and shared formatting in `report/preamble.tex`. Build it with

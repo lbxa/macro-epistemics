@@ -1,5 +1,8 @@
 # Apart Epistemics Sprint template provenance
 
+This records the November 2026 sprint layout. The active manuscript now uses
+the [ICML 2025 working format](../.AGENTS.md).
+
 Lucas supplied **Copy of Apart Research hackathon submission template.pdf** on
 2026-11-14 and requested its formatting combined with the recommended section
 structure in the chat. The unchanged [source PDF](apart-epistemics-template.pdf)

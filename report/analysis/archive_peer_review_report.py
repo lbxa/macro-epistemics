@@ -30,7 +30,11 @@ def selected_files(root: Path) -> tuple[str, ...]:
             "Unexpected stage-1 adjudication file; refusing report packaging"
         )
     patterns = (
+        "report/.AGENTS.md",
         "report/epistemics/*.tex",
+        "report/epistemics/*.sty",
+        "report/epistemics/icml2025.bst",
+        "report/epistemics/references.bib",
         "report/epistemics/README.md",
         "report/epistemics/review.md",
         "report/epistemics/sections/*.tex",

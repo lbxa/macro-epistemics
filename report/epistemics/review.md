@@ -1,3 +1,35 @@
+# Author byline restored — 2026-12-05
+
+Page 1 now shows Lucas Barbosa and Stefan Gazzana. The affiliation and
+correspondence footnote and the working-draft notice are visible. Both names
+appear in the PDF metadata. The clean build produced 49 pages and resolved
+all citations and cross-references.
+
+PDF SHA-256 `8f2178b4a9176bf1fb20b48f8481d7ab3e083346bd6713ab6958e861f45d4e09`.
+
+# ICML 2025 working format — 2026-12-05
+
+The manuscript uses the supplied ICML 2025 style in review layout with a
+local draft notice. The main body reaches page 7, followed on that page by
+the Impact Statement and all 17 author–year references. The single-column
+appendix begins on page 8. The 49-page PDF uses US Letter and embedded fonts.
+
+I reviewed the rendered pages in contact sheets and inspected the front
+matter, main figures, sample panels, bibliography, and representative
+appendix tables at reading size. Wide exhibits stay together and leave
+space at some page breaks. The clean build has no unresolved citations,
+references, or overfull boxes. The curated report sources build a
+byte-identical PDF in a fresh directory.
+
+```sh
+SOURCE_DATE_EPOCH=1794821400 FORCE_SOURCE_DATE=1 make -C report LATEXMK='latexmk -gg'
+```
+
+PDF SHA-256 `d38f098d17b7946a2cce14b1a6b6fd62e965679b1c2f791cf696ea31bc1b19d5`.
+The working PDF retains experiment provenance links. A future double-blind
+submission requires a full anonymity pass. Independent adjudication and
+author scientific review remain open.
+
 # Normal bibliography type — 2026-11-20
 
 Restored the bibliography to normal 11 pt type and tightened entry spacing.

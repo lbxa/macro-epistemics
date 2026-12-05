@@ -1,12 +1,17 @@
 # Macro-Epistemics venue record
 
+## ICML 2025 working format — 2026-12-05
+
+The active manuscript uses the supplied ICML 2025 style as its working format.
+It builds with a named title block and a local draft notice.
+The [report template guide](../../report/.AGENTS.md) records the layout and
+the 2025 submission terms. The publication venue remains open.
+
 ## Peer-review working revision — 2026-11-16
 
 Lucas requested implementing external feedback toward a peer-reviewed
-publication. The proposed journal is TMLR; a focused non-archival workshop is
-an alternative. No submission is authorized by this revision, and the final
-venue is not selected. The active manuscript is a working revision in its
-existing typography.
+publication. The proposed journal was TMLR, with a focused non-archival
+workshop as an alternative.
 
 The official [TMLR author guide](https://www.jmlr.org/tmlr/author-guide.html),
 [acceptance criteria](https://www.jmlr.org/tmlr/acceptance-criteria.html) and
@@ -49,11 +54,9 @@ and the supplied [source PDF](../../report/template/apart-epistemics-template.pd
 The [layout record](../../report/template/epistemics.md) documents the section
 structure and Computer Modern typography.
 
-The active source is `report/epistemics/main.tex`, with layout in `preamble.tex`
-and individual prose files ordered by `sections/outline.tex`. `make -C report` builds
-`report/epistemics/build/main.pdf` using pdfLaTeX via latexmk. The draft adapts
-Letter geometry, title rules, author block, and heading hierarchy, using native
-Computer Modern text and mathematics at Lucas's request.
+That draft adapted Letter geometry, title rules, the author block, and the
+heading hierarchy, using native Computer Modern text and mathematics at
+Lucas's request.
 
 The [historical venue records](historical-venues.md) preserve template provenance,
 prior formatting choices, and original submission limits for imported manuscripts.

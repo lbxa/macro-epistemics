@@ -25,8 +25,9 @@ if ! command -v latexmk >/dev/null || ! command -v pdflatex >/dev/null; then
   export PATH="$tex_dir/.TinyTeX/bin/x86_64-linux:$PATH"
 
   # Supplement the pinned distribution from the final TeX Live 2025 package set.
+  # The bundled ICML style loads eso-pic and forloop even in the named draft.
   tlmgr --repository https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final \
-    install cm-super float microtype pdfcol tcolorbox tikzfill titlesec varwidth xurl
+    install cm-super eso-pic float forloop microtype pdfcol tcolorbox tikzfill titlesec varwidth xurl
 fi
 
 export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-1794821400}"

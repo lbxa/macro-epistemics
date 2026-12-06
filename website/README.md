@@ -123,6 +123,11 @@ writing identical `src/data/research.json` and `public/data/research.json`.
 
 ## Changelog
 
+### 2026-12-06
+
+- Install the ICML paper template's `eso-pic` and `forloop` dependencies
+  from the pinned TeX Live 2025 package set during Workers Builds.
+
 ### 2026-11-20
 
 - Compile the working manuscript on each site build and publish it at the

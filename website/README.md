@@ -125,8 +125,8 @@ writing identical `src/data/research.json` and `public/data/research.json`.
 
 ### 2026-12-06
 
-- Install the ICML paper template's `eso-pic` and `forloop` dependencies
-  from the pinned TeX Live 2025 package set during Workers Builds.
+- Install the ICML paper template's style packages and Courier fonts from
+  the pinned TeX Live 2025 package set during Workers Builds.
 
 ### 2026-11-20
 
